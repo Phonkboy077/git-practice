@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Версия из master.
+=======
+Версия из feature-update.
+>>>>>>> feature-update
